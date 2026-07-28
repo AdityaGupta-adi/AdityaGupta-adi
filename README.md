@@ -1,16 +1,56 @@
-## Hi there 👋
+<div align="center">
 
-<!--
-**AdityaGupta-adi/AdityaGupta-adi** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+# Hi there, I'm Aditya Gupta 👋
 
-Here are some ideas to get you started:
+### 💻 BCA Student | Aspiring Software Engineer | AI & ML Enthusiast
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+<img src="https://readme-typing-svg.demolab.com?font=Poppins&size=24&pause=1000&center=true&vCenter=true&width=700&lines=Welcome+to+my+GitHub!;Aspiring+Software+Engineer;AI+%26+Machine+Learning+Enthusiast;Always+Learning+New+Technologies" alt="Typing SVG" />
+
+</div>
+
+---
+
+## 👨‍💻 About Me
+
+- 🎓 BCA Student at **COER University, Roorkee**
+- 🎯 Aspiring **Software Engineer**
+- 🤖 Passionate about **Artificial Intelligence & Machine Learning**
+- 🌱 Currently learning **React.js, Node.js, MongoDB and DSA**
+- 💡 Interested in solving real-world problems through technology
+- 🚀 Continuously improving my development skills
+
+---
+
+## 🌐 Connect with Me
+
+<p align="left">
+
+<a href="https://instagram.com/optimist_aditya01">
+<img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white"/>
+</a>
+
+<a href="https://www.linkedin.com/in/aditya-gupta-2a5818425">
+<img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/>
+</a>
+
+<a href="https://www.youtube.com/@adishu-19.03">
+<img src="https://img.shields.io/badge/YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white"/>
+</a>
+
+<a href="mailto:adityalives1903@gmail.com">
+<img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white"/>
+</a>
+
+</p>
+
+---
+
+## 🚀 Current Focus
+
+- 📚 Learning Full Stack Development
+- 🧠 Improving Data Structures & Algorithms
+- 💻 Building real-world software projects
+- 🌍 Exploring Open Source
+- ⚡ Becoming a better Software Engineer every day
+
+---
