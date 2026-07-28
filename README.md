@@ -86,3 +86,18 @@
 </p>
 
 ---
+## 🎯 Goals for 2027
+
+- 🚀 Build 10+ Real World Projects
+- 💼 Secure a Software Engineering Internship
+- 🌱 Contribute to Open Source
+- 📚 Master Data Structures & Algorithms
+- 🤖 Improve AI & Machine Learning Skills
+
+---
+
+<p align="center">
+
+⭐ If you like my work, consider following me and starring my repositories!
+
+</p>
